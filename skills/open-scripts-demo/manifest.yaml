@@ -1,0 +1,26 @@
+schemaVersion: 1
+name: open-scripts-demo
+version: 1.0.0
+description: 在 Open Scripts 核對 Demo 與原台本、連結聲演署名，並處理投稿與審核。
+tags:
+  - open-scripts
+  - demo
+  - audio
+  - credits
+entrypoint: SKILL.md
+compatibility:
+  - claude-code
+  - codex
+  - gemini-cli
+  - custom
+permissions:
+  network:
+    - configured Open Scripts instance
+    - public source URLs
+requires:
+  mcp:
+    - Open Scripts content-management MCP
+  skills:
+    - external-public-script-import
+owner: personal
+verified: false

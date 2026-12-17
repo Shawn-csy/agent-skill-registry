@@ -1,0 +1,21 @@
+schemaVersion: 1
+name: external-public-script-import
+version: 1.0.0
+description: 核對來源、作者及封面，將外部公開台本登錄到 Open Scripts。
+tags:
+  - open-scripts
+  - catalog
+  - import
+entrypoint: SKILL.md
+compatibility:
+  - claude-code
+  - codex
+  - gemini-cli
+  - custom
+permissions:
+  network:
+    - configured Open Scripts instance
+    - public source URLs
+requires: {}
+owner: personal
+verified: false
