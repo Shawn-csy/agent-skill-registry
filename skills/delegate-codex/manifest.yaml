@@ -1,0 +1,28 @@
+schemaVersion: 1
+name: delegate-codex
+version: 1.0.0
+description: 將獨立的開發任務交給本機 Codex CLI，並審查改動和驗證結果。
+tags:
+  - codex
+  - cli
+  - development
+  - delegation
+entrypoint: SKILL.md
+compatibility:
+  - claude-code
+  - codex
+  - gemini-cli
+  - custom
+permissions:
+  filesystem:
+    read: true
+    write: true
+  shell: true
+  network:
+    - configured Codex service
+requires:
+  tools:
+    - codex
+    - git
+owner: personal
+verified: false

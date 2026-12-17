@@ -1,0 +1,26 @@
+schemaVersion: 1
+name: brag
+version: 1.0.0
+description: 從 Git 歷史與近期 PR 整理可追溯的成就紀錄。
+tags:
+  - git
+  - writing
+  - career
+entrypoint: SKILL.md
+compatibility:
+  - claude-code
+  - codex
+  - gemini-cli
+  - custom
+permissions:
+  filesystem:
+    read: true
+    write: true
+  shell: true
+  network:
+    - api.github.com
+requires:
+  tools:
+    - git
+owner: personal
+verified: false

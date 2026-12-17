@@ -1,0 +1,26 @@
+schemaVersion: 1
+name: open-scripts-audio-catalog
+version: 1.0.0
+description: 查核音聲作品的公開來源與參與署名，建立和更新 Open Scripts 作品目錄。
+tags:
+  - open-scripts
+  - catalog
+  - audio
+  - credits
+entrypoint: SKILL.md
+compatibility:
+  - claude-code
+  - codex
+  - gemini-cli
+  - custom
+permissions:
+  filesystem:
+    read: true
+    write: true
+  shell: true
+  network:
+    - configured Open Scripts instance
+    - public source URLs
+requires: {}
+owner: personal
+verified: false
