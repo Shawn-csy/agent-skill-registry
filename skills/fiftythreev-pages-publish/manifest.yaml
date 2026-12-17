@@ -1,0 +1,29 @@
+schemaVersion: 1
+name: fiftythreev-pages-publish
+version: 1.0.0
+description: Build, preview, audit, and publish a Fiftythreev Website Factory site through its configured controller and Cloudflare Pages publisher.
+tags:
+  - fiftythreev
+  - cloudflare
+  - pages
+  - deployment
+  - seo
+entrypoint: SKILL.md
+compatibility:
+  - claude-code
+  - codex
+  - gemini-cli
+  - custom
+permissions:
+  filesystem:
+    read: true
+    write: true
+  network:
+    - configured Website Factory controller
+    - configured preview and production URLs
+    - api.cloudflare.com
+requires:
+  services:
+    - Website Factory controller, build worker, and Pages publisher
+owner: personal
+verified: false
