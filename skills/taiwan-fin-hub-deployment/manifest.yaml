@@ -1,0 +1,36 @@
+schemaVersion: 1
+name: taiwan-fin-hub-deployment
+version: 1.0.0
+description: Deploy Taiwan Fin Hub through its configured local container or Cloudflare Worker, and verify the live release at the production URL.
+tags:
+  - taiwan-fin-hub
+  - cloudflare
+  - d1
+  - deployment
+  - orbstack
+entrypoint: SKILL.md
+compatibility:
+  - claude-code
+  - codex
+  - gemini-cli
+  - custom
+permissions:
+  filesystem:
+    read: true
+    write: true
+  shell: true
+  network:
+    - configured origin and production URLs
+    - api.cloudflare.com
+requires:
+  tools:
+    - git
+    - node
+    - npm
+  localDeploymentTools:
+    - docker
+    - curl
+  workerDeploymentTools:
+    - wrangler
+owner: personal
+verified: false
