@@ -1,0 +1,6 @@
+python-pptx==1.0.2
+Pillow==13.0.0
+lxml==6.1.1
+reportlab==4.4.10
+XlsxWriter==3.3.5
+typing-extensions==4.16.0

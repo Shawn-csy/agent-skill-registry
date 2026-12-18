@@ -1,0 +1,30 @@
+schemaVersion: 1
+name: presentation-art-director-community
+version: 1.2.0-rc.5
+description: 簡報美術總監。規劃、製作與驗收可編輯的中英文 PowerPoint，含講者備註、逐頁視覺檢查與 PDF 交付流程。
+tags:
+  - presentations
+  - powerpoint
+  - art-direction
+  - design
+  - pdf
+entrypoint: SKILL.md
+compatibility:
+  - codex
+  - claude-code
+  - gemini-cli
+  - custom
+permissions:
+  filesystem:
+    read: true
+    write: true
+  shell: true
+  network: []
+requires:
+  tools:
+    - Python 3.12
+    - Node.js for optional rendering
+    - Managed @oai/artifact-tool 2.8.259 for optional rendering
+    - Windows for optional editable font embedding
+owner: personal
+verified: false
